@@ -1,0 +1,352 @@
+
+======================================================================
+DATASET: train.csv
+======================================================================
+Dimensions: (3000888, 6)
+Columns: ['id', 'date', 'store_nbr', 'family', 'sales', 'onpromotion']
+
+Data Types:
+id               int64
+date            object
+store_nbr        int64
+family          object
+sales          float64
+onpromotion      int64
+
+Missing Values:
+id             0
+date           0
+store_nbr      0
+family         0
+sales          0
+onpromotion    0
+Total Missing: 0
+Blank / Whitespace Cells: 0
+Complete Duplicate Rows: 0
+Duplicate Key Records (['id']): 0
+Invalid Dates: 0
+First Date: 2013-01-01 00:00:00
+Last Date: 2017-08-15 00:00:00
+Unique Dates: 1684
+
+Infinite Values:
+id             0
+store_nbr      0
+sales          0
+onpromotion    0
+
+Negative Values:
+id             0
+store_nbr      0
+sales          0
+onpromotion    0
+
+Zero Values:
+id                   1
+store_nbr            0
+sales           939130
+onpromotion    2389559
+
+======================================================================
+DATASET: test.csv
+======================================================================
+Dimensions: (28512, 5)
+Columns: ['id', 'date', 'store_nbr', 'family', 'onpromotion']
+
+Data Types:
+id              int64
+date           object
+store_nbr       int64
+family         object
+onpromotion     int64
+
+Missing Values:
+id             0
+date           0
+store_nbr      0
+family         0
+onpromotion    0
+Total Missing: 0
+Blank / Whitespace Cells: 0
+Complete Duplicate Rows: 0
+Duplicate Key Records (['id']): 0
+Invalid Dates: 0
+First Date: 2017-08-16 00:00:00
+Last Date: 2017-08-31 00:00:00
+Unique Dates: 16
+
+Infinite Values:
+id             0
+store_nbr      0
+onpromotion    0
+
+Negative Values:
+id             0
+store_nbr      0
+onpromotion    0
+
+Zero Values:
+id                 0
+store_nbr          0
+onpromotion    15943
+
+======================================================================
+DATASET: stores.csv
+======================================================================
+Dimensions: (54, 5)
+Columns: ['store_nbr', 'city', 'state', 'type', 'cluster']
+
+Data Types:
+store_nbr     int64
+city         object
+state        object
+type         object
+cluster       int64
+
+Missing Values:
+store_nbr    0
+city         0
+state        0
+type         0
+cluster      0
+Total Missing: 0
+Blank / Whitespace Cells: 0
+Complete Duplicate Rows: 0
+Duplicate Key Records (['store_nbr']): 0
+
+Infinite Values:
+store_nbr    0
+cluster      0
+
+Negative Values:
+store_nbr    0
+cluster      0
+
+Zero Values:
+store_nbr    0
+cluster      0
+
+======================================================================
+DATASET: oil.csv
+======================================================================
+Dimensions: (1218, 2)
+Columns: ['date', 'dcoilwtico']
+
+Data Types:
+date           object
+dcoilwtico    float64
+
+Missing Values:
+date           0
+dcoilwtico    43
+Total Missing: 43
+Blank / Whitespace Cells: 0
+Complete Duplicate Rows: 0
+Duplicate Key Records (['date']): 0
+Invalid Dates: 0
+First Date: 2013-01-01 00:00:00
+Last Date: 2017-08-31 00:00:00
+Unique Dates: 1218
+
+Infinite Values:
+dcoilwtico    0
+
+Negative Values:
+dcoilwtico    0
+
+Zero Values:
+dcoilwtico    0
+
+======================================================================
+DATASET: holidays_events.csv
+======================================================================
+Dimensions: (350, 6)
+Columns: ['date', 'type', 'locale', 'locale_name', 'description', 'transferred']
+
+Data Types:
+date           object
+type           object
+locale         object
+locale_name    object
+description    object
+transferred      bool
+
+Missing Values:
+date           0
+type           0
+locale         0
+locale_name    0
+description    0
+transferred    0
+Total Missing: 0
+Blank / Whitespace Cells: 0
+Complete Duplicate Rows: 0
+Invalid Dates: 0
+First Date: 2012-03-02 00:00:00
+Last Date: 2017-12-26 00:00:00
+Unique Dates: 312
+
+======================================================================
+DATASET: transactions.csv
+======================================================================
+Dimensions: (83488, 3)
+Columns: ['date', 'store_nbr', 'transactions']
+
+Data Types:
+date            object
+store_nbr        int64
+transactions     int64
+
+Missing Values:
+date            0
+store_nbr       0
+transactions    0
+Total Missing: 0
+Blank / Whitespace Cells: 0
+Complete Duplicate Rows: 0
+Duplicate Key Records (['date', 'store_nbr']): 0
+Invalid Dates: 0
+First Date: 2013-01-01 00:00:00
+Last Date: 2017-08-15 00:00:00
+Unique Dates: 1682
+
+Infinite Values:
+store_nbr       0
+transactions    0
+
+Negative Values:
+store_nbr       0
+transactions    0
+
+Zero Values:
+store_nbr       0
+transactions    0
+
+======================================================================
+DATASET: sample_submission.csv
+======================================================================
+Dimensions: (28512, 2)
+Columns: ['id', 'sales']
+
+Data Types:
+id         int64
+sales    float64
+
+Missing Values:
+id       0
+sales    0
+Total Missing: 0
+Blank / Whitespace Cells: 0
+Complete Duplicate Rows: 0
+Duplicate Key Records (['id']): 0
+
+Infinite Values:
+id       0
+sales    0
+
+Negative Values:
+id       0
+sales    0
+
+Zero Values:
+id           0
+sales    28512
+
+
+======================================================================
+DATA CLEANING STARTED
+======================================================================
+
+Cleaning: train.csv
+Exact duplicate rows removed: 0
+Zero sales records preserved as valid observations.
+Saved: C:\Users\User\Documents\FUTURE_ML_01\cleaned_data\train.csv
+
+Cleaning: test.csv
+Exact duplicate rows removed: 0
+Saved: C:\Users\User\Documents\FUTURE_ML_01\cleaned_data\test.csv
+
+Cleaning: stores.csv
+Exact duplicate rows removed: 0
+Saved: C:\Users\User\Documents\FUTURE_ML_01\cleaned_data\stores.csv
+
+Cleaning: oil.csv
+Exact duplicate rows removed: 0
+Oil missing values before cleaning: 43
+Oil missing values after cleaning: 0
+Saved: C:\Users\User\Documents\FUTURE_ML_01\cleaned_data\oil.csv
+
+Cleaning: holidays_events.csv
+Exact duplicate rows removed: 0
+Saved: C:\Users\User\Documents\FUTURE_ML_01\cleaned_data\holidays_events.csv
+
+Cleaning: transactions.csv
+Exact duplicate rows removed: 0
+Saved: C:\Users\User\Documents\FUTURE_ML_01\cleaned_data\transactions.csv
+
+Cleaning: sample_submission.csv
+Exact duplicate rows removed: 0
+Sample submission zero values preserved as placeholders.
+Saved: C:\Users\User\Documents\FUTURE_ML_01\cleaned_data\sample_submission.csv
+
+
+======================================================================
+CROSS-DATASET CONSISTENCY CHECKS
+======================================================================
+Train unknown store IDs: 0
+Test unknown store IDs: 0
+Families only in train: set()
+Families only in test: set()
+Test and submission IDs match in same order: True
+
+
+======================================================================
+FINAL DATA VALIDATION
+======================================================================
+
+train.csv
+Rows: 3000888
+Columns: 6
+Missing Values: 0
+Duplicate Rows: 0
+Invalid Dates: 0
+
+test.csv
+Rows: 28512
+Columns: 5
+Missing Values: 0
+Duplicate Rows: 0
+Invalid Dates: 0
+
+stores.csv
+Rows: 54
+Columns: 5
+Missing Values: 0
+Duplicate Rows: 0
+
+oil.csv
+Rows: 1218
+Columns: 2
+Missing Values: 0
+Duplicate Rows: 0
+Invalid Dates: 0
+
+holidays_events.csv
+Rows: 350
+Columns: 6
+Missing Values: 0
+Duplicate Rows: 0
+Invalid Dates: 0
+
+transactions.csv
+Rows: 83488
+Columns: 3
+Missing Values: 0
+Duplicate Rows: 0
+Invalid Dates: 0
+
+sample_submission.csv
+Rows: 28512
+Columns: 2
+Missing Values: 0
+Duplicate Rows: 0

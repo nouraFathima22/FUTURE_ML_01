@@ -1,0 +1,55 @@
+SALES FORECASTING - BUSINESS INSIGHTS
+=================================================================
+
+1. MODEL PERFORMANCE
+MAE: 81.7440
+RMSE: 269.2737
+WAPE: 17.57%
+Mean Error Bias: 27.3495
+
+2. FORECAST OVERVIEW
+Forecast Period: 2017-08-16 to 2017-08-31
+Forecast Records: 28512
+Total Predicted Sales: 12301691.31
+Average Predicted Sales per Record: 431.46
+
+3. PRODUCT FAMILY INSIGHTS
+Highest Forecasted Family: GROCERY I
+Predicted Sales: 3709680.88
+Lowest WAPE Family: DAIRY
+Lowest Family WAPE: 12.59%
+Highest WAPE Family: BOOKS
+Highest Family WAPE: 2931.03%
+
+4. STORE INSIGHTS
+Highest Forecasted Store: 44.0
+Predicted Sales: 634899.95
+
+5. DAILY FORECAST INSIGHTS
+Highest Forecast Date: 2017-08-20
+Highest Daily Forecast: 953950.91
+Lowest Forecast Date: 2017-08-24
+Lowest Daily Forecast: 650895.30
+
+6. BUSINESS RECOMMENDATIONS
+- Use product-family forecasts to support inventory planning.
+- Review high-demand product families for stock availability.
+- Use store-level forecasts to support demand planning.
+- Monitor categories with higher validation errors.
+- Update the model when new actual sales data becomes available.
+
+7. IMPORTANT LIMITATION
+The final test dataset does not contain actual sales values.
+Therefore, final test forecasts cannot be directly evaluated.
+Business insights from the test period are based on predictions.
+
+8. OUTPUT FILES
+overall_model_metrics.csv
+daily_validation_analysis.csv
+family_model_performance.csv
+store_model_performance.csv
+forecast_by_date.csv
+forecast_by_family.csv
+forecast_by_store.csv
+Five PNG visualization files
+Business_Insights_Report.txt

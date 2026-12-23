@@ -1,0 +1,39 @@
+SALES AND DEMAND FORECASTING - FINAL REPORT
+============================================================
+
+1. MODEL
+HistGradientBoostingRegressor
+
+2. FORECASTING METHOD
+Recursive Multi-Step Forecasting
+
+3. FORECAST PERIOD
+Start Date: 2017-08-16
+End Date: 2017-08-31
+Forecast Days: 16
+
+4. DATASET DETAILS
+Training Rows: 3000888
+Test Rows: 28512
+Forecast Rows: 28512
+Model Features: 29
+
+5. FORECAST VALIDATION
+Missing Predictions: 0
+Negative Predictions: 0
+Duplicate Forecast IDs: 0
+Minimum Predicted Sales: 0.0000
+Maximum Predicted Sales: 12008.7389
+Average Predicted Sales: 431.4566
+
+6. OUTPUT FILES
+submission.csv
+test_forecasts_detailed.csv
+Forecasting_Report.txt
+
+7. STATUS
+Forecast generation and validation completed successfully.
+
+Note:
+Actual test-period sales are unavailable.
+Therefore, test forecasts cannot be evaluated against actual sales.

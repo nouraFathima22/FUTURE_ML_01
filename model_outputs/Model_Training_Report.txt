@@ -1,0 +1,24 @@
+======================================================================
+SALES FORECASTING MODEL TRAINING REPORT
+======================================================================
+
+Model: HistGradientBoostingRegressor
+Scikit-learn version: 1.7.2
+Training rows selected: 400000
+Validation rows: 26730
+Training period: 2013-01-29 00:00:00 to 2017-07-31 00:00:00
+Validation period: 2017-08-01 00:00:00 to 2017-08-15 00:00:00
+
+Iterations used: 120
+
+MODEL PERFORMANCE
+MAE: 81.7440
+RMSE: 269.2737
+WAPE: 17.57%
+
+VALIDATION METHOD
+Chronological validation with recursive predictions.
+Predicted sales are used to update future lag and rolling features during validation.
+
+Training target is transformed using log1p.
+Predictions are converted back using expm1.

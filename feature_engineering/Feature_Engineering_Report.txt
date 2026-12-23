@@ -1,0 +1,120 @@
+======================================================================
+CORRECTED FEATURE ENGINEERING REPORT
+======================================================================
+
+Original train shape: (3000888, 7)
+Original test shape: (28512, 7)
+
+Engineered train shape: (3000888, 32)
+Engineered test shape: (28512, 31)
+
+Total model features: 29
+
+MODEL FEATURE LIST
+store_nbr
+family
+onpromotion
+year
+month
+day
+day_of_week
+day_of_year
+week_of_year
+quarter
+is_weekend
+is_month_start
+is_month_end
+city
+state
+type
+cluster
+dcoilwtico
+is_holiday_event
+holiday_event_count
+holiday_types
+holiday_transferred_count
+sales_lag_1
+sales_lag_7
+sales_lag_14
+sales_lag_28
+sales_rolling_mean_7
+sales_rolling_mean_14
+sales_rolling_mean_28
+
+OIL PRICE VALIDATION
+Missing calendar dates added: 486
+Missing oil values before: 486
+Missing oil values after: 0
+
+TRAIN FEATURE MISSING VALUES
+store_nbr                        0
+family                           0
+onpromotion                      0
+year                             0
+month                            0
+day                              0
+day_of_week                      0
+day_of_year                      0
+week_of_year                     0
+quarter                          0
+is_weekend                       0
+is_month_start                   0
+is_month_end                     0
+city                             0
+state                            0
+type                             0
+cluster                          0
+dcoilwtico                       0
+is_holiday_event                 0
+holiday_event_count              0
+holiday_types                    0
+holiday_transferred_count        0
+sales_lag_1                   1782
+sales_lag_7                  12474
+sales_lag_14                 24948
+sales_lag_28                 49896
+sales_rolling_mean_7         12474
+sales_rolling_mean_14        24948
+sales_rolling_mean_28        49896
+
+TEST FEATURE MISSING VALUES
+store_nbr                        0
+family                           0
+onpromotion                      0
+year                             0
+month                            0
+day                              0
+day_of_week                      0
+day_of_year                      0
+week_of_year                     0
+quarter                          0
+is_weekend                       0
+is_month_start                   0
+is_month_end                     0
+city                             0
+state                            0
+type                             0
+cluster                          0
+dcoilwtico                       0
+is_holiday_event                 0
+holiday_event_count              0
+holiday_types                    0
+holiday_transferred_count        0
+sales_lag_1                  26730
+sales_lag_7                  16038
+sales_lag_14                  3564
+sales_lag_28                     0
+sales_rolling_mean_7         26730
+sales_rolling_mean_14        26730
+sales_rolling_mean_28        26730
+
+IMPORTANT NOTES
+1. Transactions are excluded because test transaction values are unavailable.
+2. Oil prices are aligned to a complete daily calendar.
+3. Internal missing oil values are time-interpolated; remaining endpoint gaps use forward/backward filling.
+4. Lag and rolling features use previous sales only.
+5. Missing test lag values are expected because future sales are unknown.
+6. Test-period lag and rolling features must be updated using predictions during recursive forecasting.
+7. Holiday features count events by date and do not represent locale-specific applicability.
+
+Feature engineering completed.
