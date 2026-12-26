@@ -1,7 +1,4 @@
-# FUTURE_ML_01
 Sales and Demand Forecasting for Businesses using Machine Learning
-Sales & Demand Forecasting for Businesses
-
 1. Project Overview
 
 This project focuses on predicting future product sales using historical sales data and machine learning techniques. It helps businesses understand sales patterns, estimate future demand, and make better inventory and business decisions.
